@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varanasi Heritage Tour — Vrinda Tours</title>
+  <meta name="description" content="2-day Varanasi Heritage Tour — sunrise boat rides, ancient ghats, temple visits, Ganga Aarti, and the weavers' quarter. Book with Vrinda Tours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css?v=2.0">
+  <style>
+    .tour-gallery-mini {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 32px 0;
+    }
+    .tour-gallery-mini .gallery-item { border-radius: var(--radius-md); height: 180px; }
+    .detail-tabs { display: flex; gap: 8px; margin-bottom: 32px; border-bottom: 1px solid var(--glass-border); padding-bottom: 16px; }
+    .detail-tab { padding: 8px 20px; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: var(--transition); }
+    .detail-tab.active { background: var(--grad-primary); color: var(--white); }
+    .detail-tab:hover:not(.active) { color: var(--white); }
+  </style>
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-logo">Vrinda <span>Tours</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+<div id="scrollProgress"></div>
+
+<!-- Navbar -->
+<nav class="navbar scrolled" id="navbar">
+  <div class="container nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 52 54" xmlns="http://www.w3.org/2000/svg" width="52" height="54">
+          <circle cx="26" cy="30" r="22" fill="none" stroke="#1e1b4b" stroke-width="2.5"/>
+          <circle cx="26" cy="7" r="5" fill="#f4a400"/>
+          <g stroke="#f4a400" stroke-width="1.4" stroke-linecap="round">
+            <line x1="26" y1="0.5" x2="26" y2="1.5"/>
+            <line x1="31.5" y1="2.5" x2="30.5" y2="3.5"/>
+            <line x1="33.5" y1="7" x2="32.5" y2="7"/>
+            <line x1="31.5" y1="11.5" x2="30.5" y2="10.5"/>
+            <line x1="20.5" y1="2.5" x2="21.5" y2="3.5"/>
+            <line x1="18.5" y1="7" x2="19.5" y2="7"/>
+            <line x1="20.5" y1="11.5" x2="21.5" y2="10.5"/>
+          </g>
+          <path d="M26 18 C23.5 13.5 19 14.5 20 18.5 C21 21 24 21.5 26 20" fill="#312e81"/>
+          <path d="M26 18 C28.5 13.5 33 14.5 32 18.5 C31 21 28 21.5 26 20" fill="#312e81"/>
+          <ellipse cx="26" cy="19" rx="2.2" ry="2.5" fill="#4338ca"/>
+          <rect x="23.8" y="19.5" width="4.4" height="7" rx="2.2" fill="#1e1b4b"/>
+          <ellipse cx="26" cy="33" rx="6" ry="8.5" fill="#1e1b4b"/>
+          <path d="M20 26 C15 20 7 21 8.5 27 C10 32.5 18.5 31.5 20 28" fill="#312e81"/>
+          <path d="M20 30 C12.5 27 5.5 32 8 38 C10 43 19 41 20 36" fill="#4338ca" opacity="0.85"/>
+          <path d="M20 34.5 C12 34 5 40 8 46 C10 50 19.5 47.5 20 42" fill="#1e1b4b" opacity="0.7"/>
+          <path d="M32 26 C37 20 45 21 43.5 27 C42 32.5 33.5 31.5 32 28" fill="#312e81"/>
+          <path d="M32 30 C39.5 27 46.5 32 44 38 C42 43 33 41 32 36" fill="#4338ca" opacity="0.85"/>
+          <path d="M32 34.5 C40 34 47 40 44 46 C42 50 32.5 47.5 32 42" fill="#1e1b4b" opacity="0.7"/>
+          <path d="M26 41.5 C23 44.5 20.5 48 22 50 C23.5 51.5 25 49 26 47 C27 49 28.5 51.5 30 50 C31.5 48 29 44.5 26 41.5Z" fill="#1e1b4b"/>
+          <path d="M10 49 Q15 46.5 20 49 Q26 51.5 32 49 Q37 46.5 42 49" fill="none" stroke="#4f46e5" stroke-width="1.1" opacity="0.55"/>
+          <g transform="translate(46,22)">
+            <circle cx="0" cy="0" r="4" fill="white" stroke="#1e1b4b" stroke-width="1"/>
+            <path d="M0 -3.5 L1.2 0 L0 1.2 L-1.2 0Z" fill="#1e1b4b"/>
+            <path d="M3.5 0 L0 1.2 L-3.5 0 L0 -1.2Z" fill="#4f46e5" opacity="0.75"/>
+          </g>
+          <g transform="translate(43 10) rotate(-35)">
+            <path d="M0 0 L7 -2.5 L5.5 0 L7 2.5Z" fill="#1e1b4b" opacity="0.85"/>
+            <path d="M1.5 -1 L1.5 -4.5 L4 -2.8Z" fill="#1e1b4b" opacity="0.7"/>
+            <path d="M3.5 1 L3.5 4 L6 2.5Z" fill="#1e1b4b" opacity="0.7"/>
+          </g>
+        </svg>
+      </div>
+      <div class="logo-text-wrap">
+        <span class="logo-name">VRINDA <span class="logo-accent">TOURS</span></span>
+        <span class="logo-tagline">Discover. Experience. Journey.</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="tours.html" class="nav-link">Tours</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="contact.html" class="btn-nav"><i class="fas fa-paper-plane"></i> Inquire Now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero" style="height: 500px;">
+  <div class="page-hero-bg">
+    <img src="images/tour-varanasi.jpg" alt="Varanasi Heritage Tour hero" loading="lazy">
+    <div class="page-hero-overlay"></div>
+  </div>
+  <div class="container page-hero-content" data-aos="fade-up">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <i class="fas fa-chevron-right"></i>
+      <a href="tours.html">Tours</a>
+      <i class="fas fa-chevron-right"></i>
+      <span>Heritage Tour</span>
+    </div>
+    <h1 class="page-hero-title">Varanasi <span>Heritage Tour</span></h1>
+    <div style="display: flex; gap: 24px; margin-top: 16px; flex-wrap: wrap;">
+      <span style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: rgba(255,255,255,0.8);"><i class="fas fa-clock" style="color: var(--accent);"></i> 2 Days / 2 Nights</span>
+      <span style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: rgba(255,255,255,0.8);"><i class="fas fa-users" style="color: var(--accent);"></i> 2–12 People</span>
+      <span style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: rgba(255,255,255,0.8);"><i class="fas fa-star" style="color: var(--accent);"></i> 5.0 Rating (48 reviews)</span>
+      <span style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: rgba(255,255,255,0.8);"><i class="fas fa-map-marker-alt" style="color: var(--accent);"></i> Varanasi</span>
+    </div>
+  </div>
+</section>
+
+<!-- Tour Details Content -->
+<section class="section-pad">
+  <div class="container">
+    <div class="tour-detail-layout">
+      <!-- Main Content -->
+      <div data-aos="fade-right">
+
+        <!-- Overview -->
+        <p style="color: var(--text-muted); line-height: 1.9; font-size: 1rem; margin-bottom: 32px;">
+          This immersive 2-day heritage tour is the definitive Varanasi experience. You'll begin with a magical sunrise boat ride on the sacred Ganges, drift past ancient ghats, and watch the city wake up to its timeless morning rituals. The journey takes you through Vishwanath Gali's silk weavers, into hidden temple courtyards, and culminates at the spectacular evening Ganga Aarti ceremony.
+        </p>
+
+        <!-- Mini Gallery -->
+        <div class="tour-gallery-mini">
+          <div class="gallery-item">
+            <img src="images/gallery-2.jpg" alt="Sunrise boat ride" loading="lazy">
+            <div class="gallery-item-overlay"><div class="gallery-item-icon"><i class="fas fa-expand-alt"></i></div></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/tour-aarti.jpg" alt="Ganga Aarti ceremony" loading="lazy">
+            <div class="gallery-item-overlay"><div class="gallery-item-icon"><i class="fas fa-expand-alt"></i></div></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/tour-streets.jpg" alt="Old Varanasi streets" loading="lazy">
+            <div class="gallery-item-overlay"><div class="gallery-item-icon"><i class="fas fa-expand-alt"></i></div></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/tour-temple.jpg" alt="Temple visit" loading="lazy">
+            <div class="gallery-item-overlay"><div class="gallery-item-icon"><i class="fas fa-expand-alt"></i></div></div>
+          </div>
+        </div>
+
+        <!-- Itinerary -->
+        <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 32px;">Tour <span>Itinerary</span></h2>
+        <div>
+          <div class="itinerary-item">
+            <div>
+              <div class="itinerary-day"><span>Day</span><strong>1</strong></div>
+            </div>
+            <div class="itinerary-content">
+              <h4>Sunrise on the Ganges & Ghat Exploration</h4>
+              <p>Start at 5:00 AM with a private wooden boat ride on the sacred Ganges. Watch the sun rise over Varanasi's ancient skyline as priests perform morning rituals on the ghats. Disembark at Dashashwamedh Ghat and walk through the narrow alleys of Vishwanath Gali to the Kashi Vishwanath Temple. After breakfast at a heritage café, explore Manikarnika Ghat — the ancient cremation ground — with careful cultural guidance. Afternoon is free to explore Banaras Hindu University grounds.</p>
+            </div>
+          </div>
+          <div class="itinerary-item">
+            <div>
+              <div class="itinerary-day"><span>Day</span><strong>1</strong></div>
+            </div>
+            <div class="itinerary-content">
+              <h4>Evening — Ganga Aarti Ceremony</h4>
+              <p>At sunset, board a private boat for front-row viewing of the breathtaking Ganga Aarti at Dashashwamedh Ghat. Watch 11 priests perform synchronized fire rituals as the chants fill the river air. Participate in the flower and diya-floating ceremony. Return to your hotel for a traditional Banarasi thali dinner.</p>
+            </div>
+          </div>
+          <div class="itinerary-item">
+            <div>
+              <div class="itinerary-day"><span>Day</span><strong>2</strong></div>
+            </div>
+            <div class="itinerary-content">
+              <h4>Silk Weavers, Street Food & Old City</h4>
+              <p>Morning visit to a traditional Banarasi silk weaving family to understand the 400-year-old craft. Walk through Godowlia market and Thatheri Bazar where bronze workers hammer out temple vessels. Street food tour includes kachori sabzi, rabri, lassi, and the iconic Banarasi chai. Visit Sankat Mochan Hanuman Temple and the ghats for sunset.</p>
+            </div>
+          </div>
+          <div class="itinerary-item" style="padding-bottom: 0;">
+            <div>
+              <div class="itinerary-day"><span>Day</span><strong>2</strong></div>
+            </div>
+            <div class="itinerary-content">
+              <h4>Farewell & Departure</h4>
+              <p>Final morning walk along the ghats at your own pace. Farewell chai with your guide. Transfer to hotel, railway station, or airport as needed.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Included / Excluded -->
+        <div class="grid-2" style="margin-top: 48px; gap: 32px;">
+          <div>
+            <h3 style="font-size: 1.2rem; margin-bottom: 20px; color: var(--secondary);"><i class="fas fa-check-circle"></i> What's Included</h3>
+            <ul class="includes-list">
+              <li class="include-item"><i class="fas fa-check icon-yes"></i> Expert certified local guide (English speaking)</li>
+              <li class="include-item"><i class="fas fa-check icon-yes"></i> Private wooden boat for river rides</li>
+              <li class="include-item"><i class="fas fa-check icon-yes"></i> All entrance fees & temple donations</li>
+              <li class="include-item"><i class="fas fa-check icon-yes"></i> Street food tour with 8+ tastings</li>
+              <li class="include-item"><i class="fas fa-check icon-yes"></i> Flower & diya kit for Ganga ceremony</li>
+              <li class="include-item"><i class="fas fa-check icon-yes"></i> 24/7 WhatsApp support</li>
+              <li class="include-item"><i class="fas fa-check icon-yes"></i> Pick-up from your hotel</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-size: 1.2rem; margin-bottom: 20px; color: #ef4444;"><i class="fas fa-times-circle"></i> Not Included</h3>
+            <ul class="includes-list">
+              <li class="include-item"><i class="fas fa-times icon-no"></i> Hotel accommodation</li>
+              <li class="include-item"><i class="fas fa-times icon-no"></i> Flights / trains to Varanasi</li>
+              <li class="include-item"><i class="fas fa-times icon-no"></i> Personal shopping expenses</li>
+              <li class="include-item"><i class="fas fa-times icon-no"></i> Lunch & dinner (guide recommendations provided)</li>
+              <li class="include-item"><i class="fas fa-times icon-no"></i> Travel insurance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div data-aos="fade-left">
+        <div class="booking-sidebar">
+          <h3>Book This Tour</h3>
+          <div class="price">₹3,500</div>
+          <p class="price-note">per person · 2 Days</p>
+
+          <form style="display: flex; flex-direction: column; gap: 16px;">
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label">Select Tour Date</label>
+              <div class="input-icon-wrap">
+                <i class="fas fa-calendar input-icon"></i>
+                <input type="date" class="form-control" name="date">
+              </div>
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label">Number of Guests</label>
+              <div class="input-icon-wrap">
+                <i class="fas fa-users input-icon"></i>
+                <select class="form-control" name="guests">
+                  <option>1 Person</option>
+                  <option>2 People</option>
+                  <option>3 People</option>
+                  <option>4 People</option>
+                  <option>5+ People</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label">Your Name</label>
+              <input type="text" class="form-control" name="name" placeholder="Full name">
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label">Phone / WhatsApp</label>
+              <input type="tel" class="form-control" name="phone" placeholder="+91 00000 00000">
+            </div>
+            <a href="contact.html" class="btn btn-gold" style="text-align: center; justify-content: center; margin-top: 8px;"><i class="fas fa-calendar-check"></i> Confirm Booking</a>
+            <a href="https://wa.me/918317043815" class="btn btn-outline" style="text-align: center; justify-content: center;"><i class="fab fa-whatsapp"></i> Ask on WhatsApp</a>
+          </form>
+
+          <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--glass-border);">
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+              <i class="fas fa-phone-alt" style="color: var(--primary);"></i>
+              <a href="tel:+918317043815" style="font-size: 0.88rem; color: var(--text-muted);">+91 83170 43815</a>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <i class="fas fa-envelope" style="color: var(--primary);"></i>
+              <a href="mailto:info@vrinda-tours.com" style="font-size: 0.88rem; color: var(--text-muted);">info@vrinda-tours.com</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Badges -->
+        <div style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: var(--radius-md); padding: 24px; margin-top: 24px;">
+          <h4 style="font-size: 0.95rem; margin-bottom: 16px;">Why Book With Us</h4>
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div class="include-item"><i class="fas fa-shield-alt icon-yes"></i> Free cancellation up to 48 hours</div>
+            <div class="include-item"><i class="fas fa-star icon-yes"></i> 5-star rated on TripAdvisor</div>
+            <div class="include-item"><i class="fas fa-headset icon-yes"></i> 24/7 WhatsApp support</div>
+            <div class="include-item"><i class="fas fa-lock icon-yes"></i> Secure booking & payment</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- More Tours -->
+<section class="section-pad" style="background: #fdf9f3;">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label" data-aos="fade-up">You Might Also Like</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">More <span>Tours</span></h2>
+    </div>
+    <div class="grid-3">
+      <div class="tour-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="tour-card-img">
+          <img src="images/tour-aarti.jpg" alt="Ganga Aarti Experience" loading="lazy">
+          <div class="tour-card-badge">Popular</div>
+          <div class="tour-card-overlay">
+            <div class="tour-meta-item"><i class="fas fa-clock"></i> 3 Hours</div>
+          </div>
+        </div>
+        <div class="tour-card-body">
+          <p class="tour-card-tag">Spiritual</p>
+          <h3>Ganga Aarti Experience</h3>
+          <p>The most powerful spiritual spectacle in Varanasi — fire, prayers, and the divine Ganges.</p>
+          <div class="tour-card-footer">
+            <div class="tour-price"><span class="price-from">From</span><span class="price-amount">₹1,200</span></div>
+            <a href="tour-details.html" class="btn btn-primary">View</a>
+          </div>
+        </div>
+      </div>
+      <div class="tour-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="tour-card-img">
+          <img src="images/tour-sarnath.jpg" alt="Sarnath Tour" loading="lazy">
+          <div class="tour-card-overlay">
+            <div class="tour-meta-item"><i class="fas fa-clock"></i> Full Day</div>
+          </div>
+        </div>
+        <div class="tour-card-body">
+          <p class="tour-card-tag">Buddhist</p>
+          <h3>Sarnath Buddhist Tour</h3>
+          <p>Where the Buddha gave his first sermon — a sacred UNESCO World Heritage site.</p>
+          <div class="tour-card-footer">
+            <div class="tour-price"><span class="price-from">From</span><span class="price-amount">₹2,800</span></div>
+            <a href="tour-details.html" class="btn btn-primary">View</a>
+          </div>
+        </div>
+      </div>
+      <div class="tour-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="tour-card-img">
+          <img src="images/tour-streets.jpg" alt="Streets of Banaras" loading="lazy">
+          <div class="tour-card-overlay">
+            <div class="tour-meta-item"><i class="fas fa-clock"></i> Half Day</div>
+          </div>
+        </div>
+        <div class="tour-card-body">
+          <p class="tour-card-tag">Street Walk</p>
+          <h3>Streets of Banaras</h3>
+          <p>Explore the ancient alleyways of the old city with a knowledgeable local guide.</p>
+          <div class="tour-card-footer">
+            <div class="tour-price"><span class="price-from">From</span><span class="price-amount">₹1,800</span></div>
+            <a href="tour-details.html" class="btn btn-primary">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 52 54" xmlns="http://www.w3.org/2000/svg" width="52" height="54">
+              <circle cx="26" cy="30" r="22" fill="none" stroke="#4f46e5" stroke-width="2.5"/>
+              <circle cx="26" cy="7" r="5" fill="#f4a400"/>
+              <g stroke="#f4a400" stroke-width="1.4" stroke-linecap="round">
+                <line x1="26" y1="0.5" x2="26" y2="1.5"/>
+                <line x1="31.5" y1="2.5" x2="30.5" y2="3.5"/>
+                <line x1="33.5" y1="7" x2="32.5" y2="7"/>
+                <line x1="31.5" y1="11.5" x2="30.5" y2="10.5"/>
+                <line x1="20.5" y1="2.5" x2="21.5" y2="3.5"/>
+                <line x1="18.5" y1="7" x2="19.5" y2="7"/>
+                <line x1="20.5" y1="11.5" x2="21.5" y2="10.5"/>
+              </g>
+              <path d="M26 18 C23.5 13.5 19 14.5 20 18.5 C21 21 24 21.5 26 20" fill="#312e81"/>
+              <path d="M26 18 C28.5 13.5 33 14.5 32 18.5 C31 21 28 21.5 26 20" fill="#312e81"/>
+              <ellipse cx="26" cy="19" rx="2.2" ry="2.5" fill="#4338ca"/>
+              <rect x="23.8" y="19.5" width="4.4" height="7" rx="2.2" fill="#1e1b4b"/>
+              <ellipse cx="26" cy="33" rx="6" ry="8.5" fill="#1e1b4b"/>
+              <path d="M20 26 C15 20 7 21 8.5 27 C10 32.5 18.5 31.5 20 28" fill="#312e81"/>
+              <path d="M20 30 C12.5 27 5.5 32 8 38 C10 43 19 41 20 36" fill="#4338ca" opacity="0.85"/>
+              <path d="M20 34.5 C12 34 5 40 8 46 C10 50 19.5 47.5 20 42" fill="#1e1b4b" opacity="0.7"/>
+              <path d="M32 26 C37 20 45 21 43.5 27 C42 32.5 33.5 31.5 32 28" fill="#312e81"/>
+              <path d="M32 30 C39.5 27 46.5 32 44 38 C42 43 33 41 32 36" fill="#4338ca" opacity="0.85"/>
+              <path d="M32 34.5 C40 34 47 40 44 46 C42 50 32.5 47.5 32 42" fill="#1e1b4b" opacity="0.7"/>
+              <path d="M26 41.5 C23 44.5 20.5 48 22 50 C23.5 51.5 25 49 26 47 C27 49 28.5 51.5 30 50 C31.5 48 29 44.5 26 41.5Z" fill="#1e1b4b"/>
+              <path d="M10 49 Q15 46.5 20 49 Q26 51.5 32 49 Q37 46.5 42 49" fill="none" stroke="#4f46e5" stroke-width="1.1" opacity="0.55"/>
+              <g transform="translate(46,22)">
+                <circle cx="0" cy="0" r="4" fill="white" stroke="#4f46e5" stroke-width="1"/>
+                <path d="M0 -3.5 L1.2 0 L0 1.2 L-1.2 0Z" fill="#4f46e5"/>
+                <path d="M3.5 0 L0 1.2 L-3.5 0 L0 -1.2Z" fill="#4f46e5" opacity="0.75"/>
+              </g>
+              <g transform="translate(43 10) rotate(-35)">
+                <path d="M0 0 L7 -2.5 L5.5 0 L7 2.5Z" fill="#4f46e5" opacity="0.85"/>
+                <path d="M1.5 -1 L1.5 -4.5 L4 -2.8Z" fill="#4f46e5" opacity="0.7"/>
+                <path d="M3.5 1 L3.5 4 L6 2.5Z" fill="#4f46e5" opacity="0.7"/>
+              </g>
+            </svg>
+          </div>
+          <div class="logo-text-wrap">
+            <span class="logo-name">VRINDA <span class="logo-accent">TOURS</span></span>
+            <span class="logo-tagline">Discover. Experience. Journey.</span>
+          </div>
+        </a>
+        <p>Crafting unforgettable spiritual journeys in the heart of Varanasi.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="tours.html">Our Tours</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Our Tours</h4>
+        <ul>
+          <li><a href="tour-details.html">Varanasi Heritage Tour</a></li>
+          <li><a href="tour-details.html">Sarnath Buddhist Tour</a></li>
+          <li><a href="tour-details.html">Ganga Aarti Experience</a></li>
+          <li><a href="tour-details.html">Streets of Banaras</a></li>
+          <li><a href="tour-details.html">Temple Circuit Tour</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <div class="contact-item"><i class="fas fa-phone-alt"></i><a href="tel:+918317043815">+91 83170 43815</a></div>
+        <div class="contact-item"><i class="fas fa-envelope"></i><a href="mailto:info@vrinda-tours.com">info@vrinda-tours.com</a></div>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Varanasi, Uttar Pradesh</span></div>
+        <a href="https://wa.me/918317043815" class="whatsapp-btn-footer"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container"><p>&copy; 2024 Vrinda Tours. All rights reserved.</p></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/918317043815" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<div id="lightbox">
+  <button class="lightbox-close"><i class="fas fa-times"></i></button>
+  <button class="lightbox-nav lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+  <img id="lightboxImg" src="" alt="Gallery">
+  <button class="lightbox-nav lightbox-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
