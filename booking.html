@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan My Trip — Vrinda Tours</title>
+  <meta name="description" content="Plan your India trip with Vrinda Tours. Send us your travel details and get a tailored plan with clear pricing — tours, Jyotirlinga yatra, cabs and hotels.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css?v=3.1">
+  <link rel="stylesheet" href="css/site.css?v=3.1">
+  <style>
+    .booking-layout { display:grid; grid-template-columns:1.5fr 1fr; gap:40px; align-items:start; }
+    .summary-card { position:sticky; top:100px; background:var(--grad-primary); color:#fff; border-radius:var(--radius-lg); padding:30px; box-shadow:var(--shadow-lg); }
+    .summary-card h3 { color:#fff; font-size:1.3rem; margin-bottom:4px; }
+    .summary-card .sub { font-size:0.8rem; color:rgba(255,255,255,0.7); margin-bottom:22px; }
+    .summary-row { display:flex; justify-content:space-between; gap:14px; padding:12px 0; border-bottom:1px solid rgba(255,255,255,0.15); font-size:0.88rem; }
+    .summary-row .k { color:rgba(255,255,255,0.7); }
+    .summary-row .v { font-weight:600; text-align:right; }
+    .summary-note { font-size:0.76rem; color:rgba(255,255,255,0.7); margin-top:18px; line-height:1.6; }
+    @media (max-width:900px){ .booking-layout{ grid-template-columns:1fr; } .summary-card{ position:static; } }
+  </style>
+</head>
+<body>
+<div id="scrollProgress"></div>
+
+<div id="site-nav" data-active="booking"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg"><img src="images/places/hero-himalaya.jpg" alt="Himalayan landscape"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Plan My Trip</span></div>
+    <h1 class="page-hero-title">Plan my <span>trip</span></h1>
+  </div>
+</section>
+
+<section class="section-pad section-white">
+  <div class="container">
+    <div class="booking-layout">
+      <!-- Form -->
+      <div data-aos="fade-up">
+        <span class="section-label">Tell Us Your Plan</span>
+        <h2 class="section-title" style="text-align:left;">A few details &amp; we'll <span>do the rest</span></h2>
+        <p style="color:var(--text-muted); margin-bottom:28px;">Share what you have in mind. We'll send a tailored itinerary and an itemised quote — no payment needed to enquire.</p>
+
+        <form id="bookingEnquiry" novalidate>
+          <!-- Web3Forms delivery -> anuragsingh44099@gmail.com -->
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New trip plan request from Vrinda Tours website">
+          <input type="hidden" name="from_name" value="Vrinda Tours Website">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="b-name">Full name *</label>
+              <div class="input-icon-wrap"><i class="fas fa-user input-icon"></i>
+                <input class="form-control" id="b-name" name="name" type="text" placeholder="Your name" required></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="b-phone">Phone *</label>
+              <div class="input-icon-wrap"><i class="fas fa-phone input-icon"></i>
+                <input class="form-control" id="b-phone" name="phone" type="tel" placeholder="+91 …" required></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="b-email">Email *</label>
+            <div class="input-icon-wrap"><i class="fas fa-envelope input-icon"></i>
+              <input class="form-control" id="b-email" name="email" type="email" placeholder="you@example.com" required></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="b-service">Service</label>
+              <select class="form-control" id="b-service" name="service">
+                <option>Tour Package</option>
+                <option>12 Jyotirlinga Yatra</option>
+                <option>Cab / Taxi</option>
+                <option>Hotel Stay</option>
+                <option>Custom / Full Trip</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="b-destination">Destination</label>
+              <div class="input-icon-wrap"><i class="fas fa-location-dot input-icon"></i>
+                <input class="form-control" id="b-destination" name="destination" type="text" placeholder="e.g. Kerala, Kedarnath, Jaipur"></div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="b-date">Travel date</label>
+              <input class="form-control" id="b-date" name="date" type="date">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="b-days">Duration (days)</label>
+              <input class="form-control" id="b-days" name="days" type="number" min="1" value="3">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="b-guests">Travellers</label>
+            <select class="form-control" id="b-guests" name="guests">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7+ (group)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="b-message">Anything else?</label>
+            <textarea class="form-control" id="b-message" name="message" rows="3" placeholder="Budget, hotel preference, food, mobility needs, special occasions…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="b-submit" style="width:100%; justify-content:center;"><i class="fas fa-paper-plane"></i> Send My Trip Request</button>
+          <div class="form-message" id="b-msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <!-- Live summary -->
+      <div data-aos="fade-up" data-aos-delay="100">
+        <div class="summary-card">
+          <h3>Your trip so far</h3>
+          <p class="sub">Updates as you fill the form</p>
+          <div class="summary-row"><span class="k">Service</span><span class="v" id="s-service">Tour Package</span></div>
+          <div class="summary-row"><span class="k">Destination</span><span class="v" id="s-destination">—</span></div>
+          <div class="summary-row"><span class="k">Travel date</span><span class="v" id="s-date">—</span></div>
+          <div class="summary-row"><span class="k">Duration</span><span class="v" id="s-days">3 days</span></div>
+          <div class="summary-row"><span class="k">Travellers</span><span class="v" id="s-guests">2</span></div>
+          <p class="summary-note"><i class="fas fa-shield-heart"></i> Enquiring is free. You'll get a clear, itemised quote before anything is booked or paid.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/layout.js?v=3.1"></script>
+<script src="js/script.js?v=3.1"></script>
+<script src="js/forms.js?v=3.1"></script>
+<script>
+  /* Prefill from URL params (destination, service, vehicle, route, category) */
+  (function prefill() {
+    const p = new URLSearchParams(window.location.search);
+    const setVal = (id, val) => { const el = document.getElementById(id); if (el && val) el.value = val; };
+    const svcMap = { 'Cab / Taxi':'Cab / Taxi', 'Hotel Stay':'Hotel Stay', 'Tour Package':'Tour Package' };
+    if (p.get('service')) {
+      const s = p.get('service');
+      const sel = document.getElementById('b-service');
+      [...sel.options].forEach(o => { if (o.value === s) sel.value = s; });
+    }
+    if (p.get('destination')) setVal('b-destination', p.get('destination'));
+    // Fold cab/hotel context into the message so nothing is lost
+    const extras = [];
+    if (p.get('vehicle')) extras.push('Vehicle: ' + p.get('vehicle'));
+    if (p.get('route')) extras.push('Route: ' + p.get('route'));
+    if (p.get('category')) extras.push('Category: ' + p.get('category'));
+    if (extras.length) {
+      const m = document.getElementById('b-message');
+      m.value = (extras.join(' · ')) + (m.value ? '\n' + m.value : '');
+    }
+  })();
+
+  /* Live summary */
+  (function liveSummary() {
+    const map = [
+      ['b-service', 's-service', v => v || 'Tour Package'],
+      ['b-destination', 's-destination', v => v || '—'],
+      ['b-date', 's-date', v => v || '—'],
+      ['b-days', 's-days', v => v ? v + (v == 1 ? ' day' : ' days') : '—'],
+      ['b-guests', 's-guests', v => v || '2'],
+    ];
+    const sync = () => map.forEach(([src, dst, fn]) => {
+      const s = document.getElementById(src), d = document.getElementById(dst);
+      if (s && d) d.textContent = fn(s.value);
+    });
+    map.forEach(([src]) => {
+      const el = document.getElementById(src);
+      if (el) { el.addEventListener('input', sync); el.addEventListener('change', sync); }
+    });
+    sync();
+  })();
+
+  initVrindaForm('bookingEnquiry', 'b-msg', 'b-submit');
+</script>
+</body>
+</html>

@@ -20,55 +20,8 @@ if (scrollProgress) {
   });
 }
 
-/* ---- 3. Navbar Scroll Effect ---- */
-const navbar = document.getElementById('navbar');
-if (navbar) {
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 60) {
-      navbar.classList.add('scrolled');
-    } else {
-      navbar.classList.remove('scrolled');
-    }
-  });
-}
-
-/* ---- 4. Mobile Menu ---- */
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
-
-if (menuToggle && navLinks) {
-  menuToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
-    menuToggle.classList.toggle('active');
-  });
-
-  // Close on nav link click
-  navLinks.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-      navLinks.classList.remove('open');
-      menuToggle.classList.remove('active');
-    });
-  });
-
-  // Close on outside click
-  document.addEventListener('click', (e) => {
-    if (!navbar.contains(e.target)) {
-      navLinks.classList.remove('open');
-      menuToggle.classList.remove('active');
-    }
-  });
-}
-
-/* ---- 5. Active Nav Link ---- */
-(function setActiveNavLink() {
-  const page = window.location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav-link').forEach(link => {
-    const href = link.getAttribute('href');
-    if (href === page || (page === '' && href === 'index.html')) {
-      link.classList.add('active');
-    }
-  });
-})();
+/* ---- 3–5. Navbar, mobile menu & active link ---- */
+/* Handled in js/layout.js (shared header/footer injection). */
 
 /* ---- 6. AOS Init ---- */
 if (typeof AOS !== 'undefined') {
@@ -197,20 +150,7 @@ if (statsSection) {
 }
 
 /* ---- 11. Back to Top ---- */
-const backToTop = document.querySelector('.back-to-top');
-if (backToTop) {
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 500) {
-      backToTop.classList.add('visible');
-    } else {
-      backToTop.classList.remove('visible');
-    }
-  });
-
-  backToTop.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-}
+/* Handled in js/layout.js. */
 
 /* ---- 12. FAQ Accordion ---- */
 document.querySelectorAll('.faq-question').forEach(btn => {
