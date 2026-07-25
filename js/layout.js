@@ -3,7 +3,7 @@
    Injected into #site-nav and #site-footer on every page
    so the navbar, logo and footer stay identical everywhere.
    Set data-active on #site-nav to highlight the current link:
-   home | about | services | gallery | contact
+   home | about | services | contact
    ============================================= */
 (function () {
   // Clean, legible emblem: sun over a temple spire over the Ganga, on a teal medallion.

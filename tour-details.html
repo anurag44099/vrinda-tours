@@ -167,21 +167,21 @@
         <div class="booking-sidebar">
           <h3>Book This Tour</h3>
           <div class="price">₹3,500</div>
-          <p class="price-note">per person · 2 Days</p>
+          <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom:20px;">per person · 2 Days</p>
 
           <form style="display: flex; flex-direction: column; gap: 16px;">
             <div class="form-group" style="margin-bottom: 0;">
-              <label class="form-label">Select Tour Date</label>
+              <label class="form-label" for="td-date">Select Tour Date</label>
               <div class="input-icon-wrap">
                 <i class="fas fa-calendar input-icon"></i>
-                <input type="date" class="form-control" name="date">
+                <input type="date" id="td-date" class="form-control" name="date">
               </div>
             </div>
             <div class="form-group" style="margin-bottom: 0;">
-              <label class="form-label">Number of Guests</label>
+              <label class="form-label" for="td-guests">Number of Guests</label>
               <div class="input-icon-wrap">
                 <i class="fas fa-users input-icon"></i>
-                <select class="form-control" name="guests">
+                <select class="form-control" id="td-guests" name="guests">
                   <option>1 Person</option>
                   <option>2 People</option>
                   <option>3 People</option>
@@ -191,12 +191,12 @@
               </div>
             </div>
             <div class="form-group" style="margin-bottom: 0;">
-              <label class="form-label">Your Name</label>
-              <input type="text" class="form-control" name="name" placeholder="Full name">
+              <label class="form-label" for="td-name">Your Name</label>
+              <input type="text" id="td-name" class="form-control" name="name" placeholder="Full name">
             </div>
             <div class="form-group" style="margin-bottom: 0;">
-              <label class="form-label">Phone / WhatsApp</label>
-              <input type="tel" class="form-control" name="phone" placeholder="+91 00000 00000">
+              <label class="form-label" for="td-phone">Phone / WhatsApp</label>
+              <input type="tel" id="td-phone" class="form-control" name="phone" placeholder="+91 00000 00000">
             </div>
             <a href="contact.html" class="btn btn-gold" style="text-align: center; justify-content: center; margin-top: 8px;"><i class="fas fa-calendar-check"></i> Confirm Booking</a>
             <a href="https://wa.me/918317043815" class="btn btn-outline" style="text-align: center; justify-content: center;"><i class="fab fa-whatsapp"></i> Ask on WhatsApp</a>
@@ -297,10 +297,10 @@
 <div id="site-footer"></div>
 
 <div id="lightbox">
-  <button class="lightbox-close"><i class="fas fa-times"></i></button>
-  <button class="lightbox-nav lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+  <button class="lightbox-close" aria-label="Close"><i class="fas fa-times"></i></button>
+  <button class="lightbox-nav lightbox-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
   <img id="lightboxImg" src="" alt="Gallery">
-  <button class="lightbox-nav lightbox-next"><i class="fas fa-chevron-right"></i></button>
+  <button class="lightbox-nav lightbox-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
