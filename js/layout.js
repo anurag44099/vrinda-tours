@@ -12,11 +12,23 @@
     '<svg class="logo-badge" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
       '<circle cx="24" cy="24" r="23" fill="#16414e"/>' +
       '<circle cx="24" cy="24" r="22" fill="none" stroke="#f0b24a" stroke-width="1.4"/>' +
-      '<circle cx="24" cy="13.5" r="3" fill="#f0b24a"/>' +
-      '<path d="M24 17.5 L33 34 L15 34 Z" fill="#e07b39"/>' +
-      '<path d="M24 21.5 L29.5 34 L18.5 34 Z" fill="#f0b24a"/>' +
-      '<path d="M11 37.5 q3.25 -2.4 6.5 0 t6.5 0 t6.5 0" fill="none" stroke="#8fbcc7" stroke-width="1.5" stroke-linecap="round"/>' +
-      '<path d="M12.5 41 q3 -2.2 6 0 t6 0 t6 0" fill="none" stroke="#5f97a6" stroke-width="1.3" stroke-linecap="round" opacity="0.75"/>' +
+      // peacock — sun + crest + body + fanned tail, in brass/cream on teal for clear contrast
+      '<circle cx="24" cy="9.5" r="2.8" fill="#f0b24a"/>' +
+      '<ellipse cx="24" cy="16.5" rx="2.3" ry="2.7" fill="#f0b24a"/>' +
+      '<path d="M24 13.6 V11 M24 13.6 L25.5 11.9 M24 13.6 L22.5 11.9" stroke="#f0b24a" stroke-width="0.8" stroke-linecap="round" fill="none"/>' +
+      '<path d="M24 18.5 C21 22 21 27 24 31 C27 27 27 22 24 18.5Z" fill="#e8c88a"/>' +
+      '<g fill="none" stroke="#cdd9c0" stroke-width="1.3" stroke-linecap="round">' +
+        '<path d="M24 30 C16 30 12 36 13 40"/>' +
+        '<path d="M24 30 C19 31 16 37 17 41"/>' +
+        '<path d="M24 30 C24 34 24 39 24 42"/>' +
+        '<path d="M24 30 C29 31 32 37 31 41"/>' +
+        '<path d="M24 30 C32 30 36 36 35 40"/>' +
+      '</g>' +
+      '<g fill="#f0b24a">' +
+        '<circle cx="13" cy="40.5" r="1.4"/><circle cx="17" cy="41.5" r="1.4"/>' +
+        '<circle cx="24" cy="42.5" r="1.4"/><circle cx="31" cy="41.5" r="1.4"/>' +
+        '<circle cx="35" cy="40.5" r="1.4"/>' +
+      '</g>' +
     '</svg></span>' +
     '<span class="logo-text-wrap">' +
       '<span class="logo-name">VRINDA <span class="logo-accent">TOURS</span></span>' +
@@ -40,7 +52,6 @@
             '<a href="hotels.html"><i class="fas fa-hotel"></i> Hotels &amp; Stays</a>' +
           '</div>' +
         '</li>' +
-        '<li><a href="gallery.html" class="nav-link" data-nav="gallery">Gallery</a></li>' +
         '<li><a href="contact.html" class="nav-link" data-nav="contact">Contact Us</a></li>' +
       '</ul>' +
       '<div class="nav-right">' +
@@ -65,7 +76,6 @@
         '<li><a href="index.html">Home</a></li>' +
         '<li><a href="about.html">About Us</a></li>' +
         '<li><a href="destinations.html">Destinations</a></li>' +
-        '<li><a href="gallery.html">Gallery</a></li>' +
         '<li><a href="contact.html">Contact</a></li>' +
       '</ul></div>' +
       '<div class="footer-links"><h4>Services</h4><ul>' +

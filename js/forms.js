@@ -2,10 +2,10 @@
    VRINDA TOURS — Web3Forms submission handler
    Delivers form submissions by email to the address
    registered with your Web3Forms access key
-   (set up with anuragsingh44099@gmail.com).
+   (set up with info@vrinda-tours.com).
 
    SETUP (one time):
-   1. Go to https://web3forms.com  → enter anuragsingh44099@gmail.com
+   1. Go to https://web3forms.com  → enter info@vrinda-tours.com
    2. Copy the Access Key they email you.
    3. Replace YOUR_WEB3FORMS_ACCESS_KEY in the hidden
       "access_key" field on contact.html and booking.html.
@@ -37,7 +37,7 @@ function initVrindaForm(formId, msgId, submitId) {
 
     // Not configured yet
     if (data.get('access_key') === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-      setMsg('Form is not connected yet. Add your Web3Forms access key (see README_FORM_SETUP.md), then submissions will email anuragsingh44099@gmail.com.', 'error');
+      setMsg('Form is not connected yet. Add your Web3Forms access key (see README_FORM_SETUP.md), then submissions will email info@vrinda-tours.com.', 'error');
       return;
     }
 

@@ -7,12 +7,12 @@ free service that emails every submission to your inbox. No server needed.
 ## One-time setup (2 minutes)
 
 1. Go to **https://web3forms.com**
-2. Enter the email **anuragsingh44099@gmail.com** and click *Create Access Key*.
+2. Enter the email **info@vrinda-tours.com** and click *Create Access Key*.
 3. Web3Forms emails you an **Access Key** (a long code). Copy it.
 4. Open these two files and replace `YOUR_WEB3FORMS_ACCESS_KEY` with your key:
    - `contact.html`  → `<input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">`
    - `booking.html`  → same line
-5. Save. Done — every form submission now arrives at **anuragsingh44099@gmail.com**.
+5. Save. Done — every form submission now arrives at **info@vrinda-tours.com**.
 
 The access key is **safe to keep in the HTML** — it only allows sending to your
 registered inbox, nothing else.
